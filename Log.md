@@ -7,3 +7,4 @@ The next two value in that log are the from and to addresses respectively, packe
 The address that emits the log, 0x0d8775f648430679a709e98d2b0cb6250d2887ef in this case, is the token contract.
 
 [Parsing topic field](https://stackoverflow.com/questions/52222758/erc20-tokens-transferred-information-from-transaction-hash)
+[Parsing topics and data field](https://ethereum.stackexchange.com/questions/12553/understanding-logs-and-log-blooms/12587)
